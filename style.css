@@ -6,3 +6,10 @@ body{grid-template-columns:208px minmax(0,1fr)}aside{padding:16px 12px}.brand{ma
 /* v1.4: status colors without isolated fills */
 .journal-grid .ill,.journal-grid .excused,.journal-grid .late,.legend .ill,.legend .excused,.legend .late{background:transparent!important}
 #rulesForm details{border:1px solid #d5dfed;padding:12px;margin:12px 0;border-radius:8px}#rulesForm summary{cursor:pointer;font-weight:600;color:#2459a6}#rulesForm [hidden]{display:none!important}.journal-grid small{color:#7849a6;font-weight:700}
+
+/* v1.4.3: keep the complete attestation label visible */
+.journal-grid select[data-kind="attOverride"]{width:88px;min-width:88px;max-width:none;padding:2px 4px;white-space:nowrap;}
+.journal-grid td:has(>select[data-kind="attOverride"]){min-width:94px;}
+
+/* v1.4.4 */
+.journal-grid thead th.section-s{background:#f6eddc!important}.journal-grid [hidden]{display:none!important}.journal-grid select[data-kind="attOverride"]{width:100px!important;min-width:100px!important;max-width:none!important;padding:2px 6px!important;box-sizing:border-box}.journal-grid td:has(>select[data-kind="attOverride"]){min-width:108px!important}.column-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:4px 12px;max-height:55vh;overflow:auto;padding:8px}.column-buttons{display:flex;gap:8px;margin:8px 0}
