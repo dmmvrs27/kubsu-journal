@@ -13,3 +13,6 @@ body{grid-template-columns:208px minmax(0,1fr)}aside{padding:16px 12px}.brand{ma
 
 /* v1.4.4 */
 .journal-grid thead th.section-s{background:#f6eddc!important}.journal-grid [hidden]{display:none!important}.journal-grid select[data-kind="attOverride"]{width:100px!important;min-width:100px!important;max-width:none!important;padding:2px 6px!important;box-sizing:border-box}.journal-grid td:has(>select[data-kind="attOverride"]){min-width:108px!important}.column-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:4px 12px;max-height:55vh;overflow:auto;padding:8px}.column-buttons{display:flex;gap:8px;margin:8px 0}
+
+/* v1.4.5: visible block edges */
+.journal-grid .boundary{border-left:2px solid #92a7c3!important}.journal-grid .block-end{border-right:2px solid #92a7c3!important}.journal-grid .section-head th:not([rowspan]){border-right:2px solid #92a7c3!important;text-align:center}.journal-grid{min-width:0;width:max-content}.journal-grid th.section-s,.journal-grid thead th.section-s.ill,.journal-grid thead th.section-s.excused,.journal-grid thead th.section-s.late{background:#f6eddc!important}.date-students{max-height:200px}
