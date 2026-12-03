@@ -16,3 +16,5 @@ body{grid-template-columns:208px minmax(0,1fr)}aside{padding:16px 12px}.brand{ma
 
 /* v1.4.5: visible block edges */
 .journal-grid .boundary{border-left:2px solid #92a7c3!important}.journal-grid .block-end{border-right:2px solid #92a7c3!important}.journal-grid .section-head th:not([rowspan]){border-right:2px solid #92a7c3!important;text-align:center}.journal-grid{min-width:0;width:max-content}.journal-grid th.section-s,.journal-grid thead th.section-s.ill,.journal-grid thead th.section-s.excused,.journal-grid thead th.section-s.late{background:#f6eddc!important}.date-students{max-height:200px}
+
+.rating-table{border-collapse:collapse;width:100%;font-size:13px;background:white}.rating-table th,.rating-table td{border:1px solid #d5dfeb;padding:8px 10px;text-align:center;white-space:nowrap}.rating-table th{background:#e2eefc;color:#173d78}.rating-table td:nth-child(2){text-align:left}.rating-table tbody tr:nth-child(even){background:#f5f8fc}.rating-table .bar{margin-top:5px;min-width:80px}
